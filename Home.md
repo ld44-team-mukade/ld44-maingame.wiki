@@ -2,3 +2,12 @@ Welcome to the ld44-maingame wiki!
 
 # Links
 - [Slack](https://ld44-team-mukade.slack.com)
+
+# References
+## Git/Github/Sourcetree
+- [サルでもわかるGit入門 〜バージョン管理を使いこなそう〜【プロジェクト管理ツールBacklog】](https://backlog.com/ja/git-tutorial/)
+- [SourceTree 設定からSSH設定＆リポジトリをcloneするまでの流れ - Qiita](https://qiita.com/github129/items/b23a24aaa359a0f8eba7)
+
+## Level Design
+- [CEDEC2016 「コントラスト」で考えるゲームデザイン・レベルデザイン](https://www.slideshare.net/KoujiOhno/cedec2016)
+- [ゲームの面白さを生み、より高めるための法則とは？──『カービィ』『スマブラ』の生みの親・桜井政博氏による研究の集大成となる講演をWeb上に再現【若ゲのいたり・特別編】](http://news.denfaminicogamer.jp/kikakuthetower/171130b)
