@@ -13,3 +13,6 @@ Welcome to the ld44-maingame wiki!
 ## Level Design
 - [CEDEC2016 「コントラスト」で考えるゲームデザイン・レベルデザイン](https://www.slideshare.net/KoujiOhno/cedec2016)
 - [ゲームの面白さを生み、より高めるための法則とは？──『カービィ』『スマブラ』の生みの親・桜井政博氏による研究の集大成となる講演をWeb上に再現【若ゲのいたり・特別編】](http://news.denfaminicogamer.jp/kikakuthetower/171130b)
+
+## etc.
+-[Ludum Dare](https://ldjam.com)
