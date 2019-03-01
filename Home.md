@@ -16,3 +16,4 @@ Welcome to the ld44-maingame wiki!
 
 ## etc.
 - [Ludum Dare](https://ldjam.com)
+開催日時は2019年4月27日10時（JST)～2019年4月30日10時（JST)
