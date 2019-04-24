@@ -10,7 +10,7 @@ https認証が使えないので、SSH認証に切り替えておく必要があ
 ## 基本の作業の流れ
 ブランチを作って、ローカルで変更をコミットして、web上にプッシュして、最後はプルリクエストで本流に合流させる
 
-![image](https://user-images.githubusercontent.com/1937287/56665062-510e9e80-66e4-11e9-967a-4f5ad2007832.png)
+![image](https://user-images.githubusercontent.com/1937287/56665738-95e70500-66e5-11e9-979b-1a52427b9937.png)
 
 ## ブランチ名の名前の付け方
 日本語は使えない
