@@ -3,6 +3,7 @@ Welcome to the ld44-maingame wiki!
 # Links
 - [Slack](https://ld44-team-mukade.slack.com)
 - [mind map](https://www.mindmeister.com/1258130518?t=E48N4Hqbz0)
+- [絵チャット](https://draw.kuku.lu/room/?hash=39947558)
 
 # Gitの使い方
 ## セットアップ
