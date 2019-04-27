@@ -32,3 +32,4 @@ https認証が使えないので、SSH認証に切り替えておく必要があ
 - [CEDEC2016 「コントラスト」で考えるゲームデザイン・レベルデザイン](https://www.slideshare.net/KoujiOhno/cedec2016)
 - [ゲームの面白さを生み、より高めるための法則とは？──『カービィ』『スマブラ』の生みの親・桜井政博氏による研究の集大成となる講演をWeb上に再現【若ゲのいたり・特別編】](http://news.denfaminicogamer.jp/kikakuthetower/171130b)
 - [なぜ作ったゲームが面白くならないのか？基礎にして奥義「フロー理論」｜かえるD｜note](https://note.mu/kaerusanu/n/nc80f9523bb8e)
+- [翡翠の商人 デザインノート](http://spa-game.com/?p=5093)
